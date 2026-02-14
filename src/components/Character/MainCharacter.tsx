@@ -44,6 +44,9 @@ const MainCharacter: React.FC<CharacterProps> = ({ state, onClick }) => {
         }
       };
 
+  // Box shadow pixel map (16x16 grid, 4px scale)
+  const pixelShadows = `16px 0px 0 0 var(--fg-warm-orange), 48px 0px 0 0 var(--fg-warm-orange), 12px 4px 0 0 var(--fg-warm-orange), 16px 4px 0 0 #2d3436, 20px 4px 0 0 var(--fg-warm-orange), 44px 4px 0 0 var(--fg-warm-orange), 48px 4px 0 0 #2d3436, 52px 4px 0 0 var(--fg-warm-orange), 12px 8px 0 0 var(--fg-warm-orange), 16px 8px 0 0 #2d3436, 20px 8px 0 0 var(--fg-warm-orange), 44px 8px 0 0 var(--fg-warm-orange), 48px 8px 0 0 #2d3436, 52px 8px 0 0 var(--fg-warm-orange), 12px 12px 0 0 var(--fg-warm-orange), 16px 12px 0 0 var(--fg-warm-orange), 20px 12px 0 0 var(--fg-warm-orange), 24px 12px 0 0 var(--fg-warm-orange), 28px 12px 0 0 var(--fg-warm-orange), 32px 12px 0 0 var(--fg-warm-orange), 36px 12px 0 0 var(--fg-warm-orange), 40px 12px 0 0 var(--fg-warm-orange), 44px 12px 0 0 var(--fg-warm-orange), 48px 12px 0 0 var(--fg-warm-orange), 12px 16px 0 0 var(--fg-warm-orange), 16px 16px 0 0 var(--fg-warm-orange), 20px 16px 0 0 var(--fg-warm-orange), 24px 16px 0 0 var(--fg-warm-orange), 28px 16px 0 0 var(--fg-warm-orange), 32px 16px 0 0 var(--fg-warm-orange), 36px 16px 0 0 var(--fg-warm-orange), 40px 16px 0 0 var(--fg-warm-orange), 44px 16px 0 0 var(--fg-warm-orange), 48px 16px 0 0 var(--fg-warm-orange), 12px 20px 0 0 var(--fg-warm-orange), 16px 20px 0 0 var(--fg-warm-orange), 24px 20px 0 0 var(--fg-warm-orange), 28px 20px 0 0 var(--fg-warm-orange), 32px 20px 0 0 var(--fg-warm-orange), 36px 20px 0 0 var(--fg-warm-orange), 44px 20px 0 0 var(--fg-warm-orange), 48px 20px 0 0 var(--fg-warm-orange), 12px 24px 0 0 var(--fg-warm-orange), 16px 24px 0 0 #fff, 20px 24px 0 0 var(--fg-warm-orange), 24px 24px 0 0 var(--fg-warm-orange), 28px 24px 0 0 var(--fg-warm-orange), 32px 24px 0 0 var(--fg-warm-orange), 36px 24px 0 0 var(--fg-warm-orange), 40px 24px 0 0 var(--fg-warm-orange), 44px 24px 0 0 #fff, 48px 24px 0 0 var(--fg-warm-orange), 12px 28px 0 0 var(--fg-warm-orange), 16px 28px 0 0 #fff, 20px 28px 0 0 #fff, 24px 28px 0 0 var(--fg-warm-orange), 28px 28px 0 0 #000, 32px 28px 0 0 #000, 36px 28px 0 0 var(--fg-warm-orange), 40px 28px 0 0 #fff, 44px 28px 0 0 #fff, 48px 28px 0 0 var(--fg-warm-orange), 16px 32px 0 0 var(--fg-warm-orange), 20px 32px 0 0 var(--fg-warm-orange), 24px 32px 0 0 #fff, 28px 32px 0 0 #fff, 32px 32px 0 0 #fff, 36px 32px 0 0 #fff, 40px 32px 0 0 var(--fg-warm-orange), 44px 32px 0 0 var(--fg-warm-orange), 16px 36px 0 0 var(--fg-warm-orange), 20px 36px 0 0 var(--fg-warm-orange), 24px 36px 0 0 #fff, 28px 36px 0 0 #fff, 32px 36px 0 0 #fff, 36px 36px 0 0 #fff, 40px 36px 0 0 var(--fg-warm-orange), 44px 36px 0 0 var(--fg-warm-orange), 16px 40px 0 0 var(--fg-warm-orange), 20px 40px 0 0 var(--fg-warm-orange), 24px 40px 0 0 var(--fg-warm-orange), 28px 40px 0 0 #fff, 32px 40px 0 0 #fff, 36px 40px 0 0 #fff, 40px 40px 0 0 #fff, 44px 40px 0 0 var(--fg-warm-orange), 48px 40px 0 0 var(--fg-warm-orange), 52px 40px 0 0 var(--fg-warm-orange), 12px 44px 0 0 var(--fg-warm-orange), 16px 44px 0 0 var(--fg-warm-orange), 20px 44px 0 0 var(--fg-warm-orange), 40px 44px 0 0 var(--fg-warm-orange), 44px 44px 0 0 var(--fg-warm-orange), 48px 44px 0 0 var(--fg-warm-orange), 52px 44px 0 0 var(--fg-warm-orange), 56px 44px 0 0 var(--fg-warm-orange), 12px 48px 0 0 var(--fg-warm-orange), 16px 48px 0 0 var(--fg-warm-orange), 44px 48px 0 0 var(--fg-warm-orange), 48px 48px 0 0 var(--fg-warm-orange), 52px 48px 0 0 var(--fg-warm-orange), 56px 48px 0 0 var(--fg-warm-orange), 44px 52px 0 0 var(--fg-warm-orange), 48px 52px 0 0 var(--fg-warm-orange), 52px 52px 0 0 var(--fg-warm-orange), 56px 52px 0 0 #fff, 48px 56px 0 0 #fff, 52px 56px 0 0 #fff`;
+
   return (
     <motion.button
       onClick={onClick}
@@ -57,6 +60,7 @@ const MainCharacter: React.FC<CharacterProps> = ({ state, onClick }) => {
         height: '64px',
         background: 'transparent',
         border: 'none',
+        outline: 'none',
         cursor: 'pointer',
         zIndex: 30,
         imageRendering: 'pixelated',
@@ -64,160 +68,43 @@ const MainCharacter: React.FC<CharacterProps> = ({ state, onClick }) => {
       aria-label="Ask the pixel fox for a quote"
     >
       <div style={{ position: 'relative', width: '100%', height: '100%' }}>
-        
+        {/* Main Body (Box Shadow Sprite) */}
         <div style={{
           position: 'absolute',
-          bottom: '4px',
-          right: '-8px',
-          width: '24px',
-          height: '28px',
-          backgroundColor: 'var(--fg-warm-orange)',
-          borderRadius: '4px',
-          transform: 'rotate(15deg)',
-        }}>
-           <div style={{
-             position: 'absolute',
-             top: 0,
-             right: 0,
-             width: '8px',
-             height: '8px',
-             backgroundColor: 'white',
-             borderRadius: '0 4px 0 0',
-           }} />
-        </div>
+          top: 0,
+          left: 0,
+          width: '4px',
+          height: '4px',
+          backgroundColor: 'transparent',
+          boxShadow: pixelShadows,
+        }} />
 
+        {/* Left Eye */}
         <div style={{
           position: 'absolute',
-          bottom: '0',
-          left: '14px',
-          width: '36px',
-          height: '28px',
-          backgroundColor: 'var(--fg-warm-orange)',
-          borderRadius: '4px 4px 2px 2px',
-        }}>
-          <div style={{
-            position: 'absolute',
-            bottom: '0',
-            left: '8px',
-            width: '20px',
-            height: '20px',
-            backgroundColor: '#fff',
-            borderRadius: '8px 8px 0 0',
-          }} />
-        </div>
+          top: '20px',
+          left: '20px',
+          width: '4px',
+          height: '4px',
+          backgroundColor: '#000',
+          boxShadow: isSpeaking ? '0 0 0 1px #fff' : 'none',
+          animation: isIdle ? 'blink 3s ease-in-out infinite' : 'none',
+        }} />
 
+        {/* Right Eye */}
         <div style={{
           position: 'absolute',
-          top: '8px',
-          left: '8px',
-          width: '48px',
-          height: '36px',
-          zIndex: 2,
-        }}>
-           <div style={{
-             position: 'absolute',
-             top: '-8px',
-             left: '4px',
-             width: '12px',
-             height: '16px',
-             backgroundColor: 'var(--fg-warm-orange)',
-             clipPath: 'polygon(50% 0%, 0% 100%, 100% 100%)',
-           }}>
-             <div style={{
-               position: 'absolute',
-               top: '4px',
-               left: '3px',
-               width: '6px',
-               height: '8px',
-               backgroundColor: '#2d3436',
-               clipPath: 'polygon(50% 0%, 0% 100%, 100% 100%)',
-             }} />
-           </div>
-           
-           <div style={{
-             position: 'absolute',
-             top: '-8px',
-             right: '4px',
-             width: '12px',
-             height: '16px',
-             backgroundColor: 'var(--fg-warm-orange)',
-             clipPath: 'polygon(50% 0%, 0% 100%, 100% 100%)',
-           }}>
-             <div style={{
-                position: 'absolute',
-                top: '4px',
-                left: '3px',
-                width: '6px',
-                height: '8px',
-                backgroundColor: '#2d3436',
-                clipPath: 'polygon(50% 0%, 0% 100%, 100% 100%)',
-              }} />
-           </div>
-
-           <div style={{
-             position: 'absolute',
-             top: '0',
-             left: '0',
-             width: '100%',
-             height: '100%',
-             backgroundColor: 'var(--fg-warm-orange)',
-             borderRadius: '8px',
-             boxShadow: '0 4px 0 rgba(0,0,0,0.1)',
-           }}>
-              <div style={{
-                position: 'absolute',
-                bottom: '0',
-                left: '4px',
-                width: '12px',
-                height: '16px',
-                backgroundColor: 'white',
-                borderRadius: '4px 4px 0 0',
-              }} />
-              <div style={{
-                position: 'absolute',
-                bottom: '0',
-                right: '4px',
-                width: '12px',
-                height: '16px',
-                backgroundColor: 'white',
-                borderRadius: '4px 4px 0 0',
-              }} />
-              
-              <div style={{
-                position: 'absolute',
-                top: '14px',
-                left: '12px',
-                width: '4px',
-                height: '4px',
-                backgroundColor: '#000',
-                boxShadow: isSpeaking ? '0 0 0 1px #fff' : 'none',
-                animation: isIdle ? 'blink 3s ease-in-out infinite' : 'none',
-              }} />
-              <div style={{
-                position: 'absolute',
-                top: '14px',
-                right: '12px',
-                width: '4px',
-                height: '4px',
-                backgroundColor: '#000',
-                boxShadow: isSpeaking ? '0 0 0 1px #fff' : 'none',
-                animation: isIdle ? 'blink 3s ease-in-out infinite' : 'none',
-              }} />
-
-              <div style={{
-                position: 'absolute',
-                top: '20px',
-                left: '50%',
-                marginLeft: '-3px',
-                width: '6px',
-                height: '4px',
-                backgroundColor: '#000',
-                borderRadius: '2px',
-              }} />
-           </div>
-        </div>
+          top: '20px',
+          left: '40px',
+          width: '4px',
+          height: '4px',
+          backgroundColor: '#000',
+          boxShadow: isSpeaking ? '0 0 0 1px #fff' : 'none',
+          animation: isIdle ? 'blink 3s ease-in-out infinite' : 'none',
+        }} />
       </div>
     </motion.button>
+
   );
 };
 

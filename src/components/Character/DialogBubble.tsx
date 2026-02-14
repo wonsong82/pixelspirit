@@ -29,7 +29,7 @@ const DialogBubble: React.FC<DialogBubbleProps> = ({ quote, isVisible, isFavorit
             position: 'absolute',
             bottom: '100%',
             left: '50%',
-            marginBottom: '20px',
+            marginBottom: '160px',
             width: 'max-content',
             maxWidth: 'var(--bubble-max-width, 320px)',
             backgroundColor: 'var(--bubble-bg)',
